@@ -4,8 +4,8 @@
 
 ## Team Members
 
-| Name | Roll Number |
-| :--- | :--- |
+| Name | 
+| :--- |
 | Awwab Ali Mirza 
 | Muhammad Shaheer 
 | Arslan Ali 
